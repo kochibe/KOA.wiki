@@ -64,12 +64,13 @@
 
 ## 業務フロー
 * [業務フロー図(jpg)](https://www.dropbox.com/s/zi820tz63mkdfvo/%E6%A5%AD%E5%8B%99%E3%83%95%E3%83%AD%E3%83%BC%E5%9B%B3.jpg?dl=0)
+<a href="https://www.dropbox.com/s/zi820tz63mkdfvo/%E6%A5%AD%E5%8B%99%E3%83%95%E3%83%AD%E3%83%BC%E5%9B%B3.jpg?dl=0" target="_blank">業務フロー図(jpg)</a>
 
 ## その他
 
 ### 資料
-* [Dropbox上「farmO決済システム」フォルダ](https://www.dropbox.com/home/KOA%E4%BA%8B%E6%A5%AD%E7%B5%84%E5%90%88/farmO%E6%B1%BA%E6%B8%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0)
-* [業務フロー図(Excel)](https://www.dropbox.com/home/KOA%E4%BA%8B%E6%A5%AD%E7%B5%84%E5%90%88/farmO%E6%B1%BA%E6%B8%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0?preview=%E6%A5%AD%E5%8B%99%E3%83%95%E3%83%AD%E3%83%BC%E5%9B%B3.xlsx)
+* [Dropbox上「farmO決済システム」フォルダ](https://www.dropbox.com/home/KOA%E4%BA%8B%E6%A5%AD%E7%B5%84%E5%90%88/farmO%E6%B1%BA%E6%B8%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0){:target="_blank"}
+* [業務フロー図(Excel)](https://www.dropbox.com/home/KOA%E4%BA%8B%E6%A5%AD%E7%B5%84%E5%90%88/farmO%E6%B1%BA%E6%B8%88%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0?preview=%E6%A5%AD%E5%8B%99%E3%83%95%E3%83%AD%E3%83%BC%E5%9B%B3.xlsx){:target="_blank"}
 
 ### いわの作業ログ
 [[iwano log]]
